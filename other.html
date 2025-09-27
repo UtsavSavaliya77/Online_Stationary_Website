@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen Store - Online Stationery</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles1.css">
+    <style>
+
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        /* Header */
+
+        .header h1 {
+            font-size: 50px;
+            text-align: center;
+            background-color: black;
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* Description Section */
+        .i1 {
+            background-color: #d8d8d850;
+
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin: 50px;
+        }
+
+        .col-2 {
+            flex-basis: 50%;
+            padding: 20px 10px;
+        }
+
+        .col-2 img {
+            max-width: 100%;
+        }
+
+        .col-2 h1 {
+            font-size: 60px;
+            line-height: 60px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: #d60c0a;
+        }
+
+        .col-2 h2 {
+            font-size: 50px;
+            line-height: 60px;
+            margin: 0px 0px 25px 0px;
+            color: #063e42;
+        }
+
+        .col-2 p {
+            font-size: 23px;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Other Materials</h1>
+    </div>
+
+    <div class="i1">
+        <!-- <img src="hc2.jpg" alt=""> -->
+        <div class="row">
+            <div class="col-2">
+                <h1>Other :</h1>
+                <h2>Handmade with Heart.</h2>
+                <p>Create something unique with every touch. Our other supplies are designed to inspire, helping you bring your
+                    ideas to life with color, texture, and creativity.</p>
+            </div>
+            <div class="col-2">
+                <img src="Other/hc2.jpg" alt="" height="400px" width="100%">
+            </div>
+        </div>
+    </div>
+
+    <section class="filters">
+        <label>Sort by Price:
+            <select id="priceFilter">
+                <option value="all">All</option>
+                <option value="low">Low to High</option>
+                <option value="high">High to Low</option>
+            </select>
+        </label>
+    </section>
+
+    <div class="products" id="productList">
+        <div class="product">
+            <img src="Other/o1.jpg" alt="Faber Castell Stamp Pad Medium">
+            <h3>Faber Castell Stamp Pad Medium</h3>
+            <p>Color : Violet <br> Size: Medium (110x69mm)</p>
+            <p>40.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Faber Castell Stamp Pad Medium', 40.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Faber Castell Stamp Pad Medium', 40.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Faber Castell Stamp Pad Medium')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o2.jpg" alt="CASIO Desktop Calculator MJ-12SB">
+            <h3>CASIO Desktop Calculator MJ-12SB</h3>
+            <p>12 Digits, 150 Steps<br>3 Years All India Warranty</p>
+            <p>195.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('CASIO Desktop Calculator MJ-12SB', 195.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('CASIO Desktop Calculator MJ-12SB', 195.0)">Buy Now</button>
+            <button class="wishlist" onclick="addToWishlist('CASIO Desktop Calculator MJ-12SB')"><span><i class='bx bx-heart'></i></span> Wishlist</button>
+        </div>
+        <div class="product">
+            <img src="Other/o3.jpg" alt="Gifts Of Love Magnetic Bookmark">
+            <h3>Gifts Of Love Magnetic Bookmark</h3>
+            <p>Product type: Bookmark <bR>Size: 6.6 x 4.4 cms</p>
+            <p>350.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Gifts Of Love Magnetic Bookmark', 350.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Gifts Of Love Magnetic Bookmark', 350.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Gifts Of Love Magnetic Bookmark')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o4.jpg" alt="Directional Magnetic Compass">
+            <h3>Directional Magnetic Compass</h3>
+            <p>Material: Stainless Steel <br>Size: 3IN</p>
+            <p>210.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Directional Magnetic Compass', 210.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Directional Magnetic Compass', 210.0)">Buy Now</button>
+            <button class="wishlist" onclick="addToWishlist('Directional Magnetic Compass')"><span><i class='bx bx-heart'></i></span> Wishlist</button>
+        </div>
+        <div class="product">
+            <img src="Other/o5.jpg" alt="Kangaro Paper Single Punch">
+            <h3>Kangaro Paper Single <br> Punch</h3>
+            <p>Punching diameter : 4.5 mm <br> Type : Manual Punch Machines</p>
+            <p>130.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Kangaro Paper Single Punch', 130.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Kangaro Paper Single Punch', 130.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Kangaro Paper Single Punch')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o6.jpg" alt="Laurel Mini-Office Plastiklips">
+            <h3>Laurel Mini-Office Plastic Clips</h3>
+            <p>Set : 21mm, 25mm and 35mm<br> Type : Mini plastic binder clips</p>
+            <p>550.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Laurel Mini-Office Plastiklips', 550.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Laurel Mini-Office Plastiklips', 550.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Laurel Mini-Office Plastiklips')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o7.jpg" alt="Deli Soft-Touch Big Cutter W2047">
+            <h3>Deli Soft-Touch Big Cutter W2047</h3>
+            <p>Material : Steel<br> Weight : 340 Grams</p>
+            <p>40.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Deli Soft-Touch Big Cutter W2047', 40.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Deli Soft-Touch Big Cutter W2047', 40.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Deli Soft-Touch Big Cutter W2047')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o8.jpg" alt="Deli Plastic Steel Scissors W6027">
+            <h3>Deli Plastic Steel Scissors W6027</h3>
+            <p>Size : 175mm<br> Body Color : Multicolor</p>
+            <p>250.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Deli Plastic Steel Scissors W6027', 250.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Deli Plastic Steel Scissors W6027', 250.0)">Buy Now</button>
+            <button class="wishlist" onclick="addToWishlist('Deli Plastic Steel Scissors W6027')"><span><i class='bx bx-heart'></i></span> Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o9.jpg" alt="Deli Desk Organizer 9 Compartment">
+            <h3>Deli Desk Organizer 9 Compartment</h3>
+            <p>Body Material : Plastic<br>Dimension : 262*129*115mm</p>
+            <p>330.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Deli Desk Organizer 9 Compartment', 330.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Deli Desk Organizer 9 Compartment', 330.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Deli Desk Organizer 9 Compartment')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o10.jpg" alt="Creative Convert Nature Desk Calendar">
+            <h3>Creative Convert Nature Desk Calendar</h3>
+            <p>Calendar Year 2025 <bR>Size: 4 x 6 Inches</p>
+            <p>340.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Creative Convert Nature Desk Calendar', 340.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Creative Convert Nature Desk Calendar', 340.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Creative Convert Nature Desk Calendar')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o11.jpg" alt="Double Wall Rubber Coated Insulated Bottles">
+            <h3>Double Wall Rubber Coated Insulated Bottles</h3>
+            <p>Material: Stainless Steel <br>Capacity : 500 ML</p>
+            <p>1100.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Double Wall Rubber Coated Insulated Bottles', 1100.0)">Add
+                to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Double Wall Rubber Coated Insulated Bottles', 1100.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Double Wall Rubber Coated Insulated Bottles')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="Other/o12.jpg" alt="Litem Plastic Neo Desk Organizer">
+            <h3>Litem Plastic Neo Desk Organizer</h3>
+            <p>Body Colour : White & Blue <br> Type : Desk organizer</p>
+            <p>1500.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Litem Plastic Neo Desk Organizer', 1500.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Litem Plastic Neo Desk Organizer', 1500.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Litem Plastic Neo Desk Organizer')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+    </div>
+    <div class="cart-wishlist-container">
+        <div class="cart1">
+            <h3>🛒 Shopping Cart</h3>
+            <ul id="cartItems"></ul>
+            <h3 id="cartTotal">Total: 0.00 Rs.</h3>
+            <button id="buyNowCart" class="buy-now-cart" onclick="buyNowCart()">Buy Now All Items</button>
+        </div>
+        <div class="wishlist1">
+            <h3><span><i class='bx bx-heart'></i></span> Wishlist</h3>
+            <ul id="wishlistItems"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

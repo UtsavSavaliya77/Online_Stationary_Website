@@ -1,0 +1,136 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+} 
+
+body {
+  position: relative;
+}
+
+/* Global CSS */
+  
+h1 {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 60px;
+}
+h3 {
+  font-size: 1.2rem;
+  padding-bottom: 1rem;
+  font-weight: 500;
+}
+
+.sec-space {
+  padding: 4rem 0;
+}
+.extra-space {
+  padding-top: 8rem;
+}
+.obj-width {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* navbar */
+
+header{
+  background-color:#292a2b;
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+#header__links li a{
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+  font-size: 1.1rem;
+  font-weight: 550;
+}
+
+
+#header__links{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  list-style: none;
+}
+
+
+#header__nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 90px;
+}
+
+#header__logo{
+  width: 90px;
+  height: 70px;
+  align-items: center;
+  border-radius: 15px;
+}
+
+#header__button{
+  margin-left: 40px;
+  background-color: white;
+  color: rgb(78, 112, 249);
+  border-radius: 20px;
+  padding: 9px 30px;
+  border-color: white;
+  font-size: 1.1rem;
+  font-weight: 550;
+}
+
+#header__icon{
+  color: white;
+  display: none;
+}
+
+@media(max-width: 1200px) {
+  .obj-width {
+    width: 95%;
+  }
+}
+
+@media(max-width:699px){
+  #header__links {
+    display: block;
+    width: 280px;
+    height: auto;
+    position: absolute;
+    top: 90px;
+    right: -100%;
+    padding: 30px 0px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+    background-color: rgb(22, 21, 21);
+    border-radius: 15px;
+    transition: all .3s;
+
+  }
+
+  #header__links.active{
+    right: 10px;
+  }
+
+  #header__links li{
+    padding: 0.75rem;
+  }
+
+  #header__icon{
+    display: block;
+    font-size: 1.7rem;
+    cursor: pointer;
+  }
+}

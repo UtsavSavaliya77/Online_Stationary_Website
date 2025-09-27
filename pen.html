@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen Store - Online Stationery</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles1.css">
+    <style>
+
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        /* Header */
+
+        .header h1 {
+            font-size: 50px;
+            text-align: center;
+            background-color: black;
+            color: white;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        /* Description Section */
+        .i1 {
+            background-color: #d8d8d850;
+
+        }
+
+        .row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin: 50px;
+        }
+
+        .col-2 {
+            flex-basis: 50%;
+            padding: 20px 10px;
+        }
+
+        .col-2 img {
+            max-width: 100%;
+        }
+
+        .col-2 h1 {
+            font-size: 60px;
+            line-height: 60px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: #d60c0a;
+        }
+
+        .col-2 h2 {
+            font-size: 50px;
+            line-height: 60px;
+            margin: 0px 0px 25px 0px;
+            color: #063e42;
+        }
+
+        .col-2 p {
+            font-size: 23px;
+            color: black;
+        }
+
+        /* Filter Products */
+
+        .filters {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .filters select {
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <h1>Pen Products</h1>
+    </div>
+
+    <div class="i1">
+        <div class="row">
+            <div class="col-2">
+                <h1>Pens : </h1>
+                <h2>Ink your imagination.</h2>
+                <p>Let your ideas flow seamlessly onto paper with our pens, crafted to ink your imagination with
+                    precision and style.</p>
+            </div>
+            <div class="col-2">
+                <img src="images/penc.jpg" alt="" height="400px" width="100%">
+            </div>
+        </div>
+    </div>
+
+    <section class="filters">
+        <label>Sort by Price:
+            <select id="priceFilter">
+                <option value="all">All</option>
+                <option value="low">Low to High</option>
+                <option value="high">High to Low</option>
+            </select>
+        </label>
+    </section>
+
+    <div class="products" id="productList">
+        <div class="product">
+            <img src="images/p1.jpg" alt="Linc Pentonic Retractable Ball Pen Blue B-RT">
+            <h3>Linc Pentonic Retractable Ball Pen Blue B-RT</h3>
+            <p>Ink Color : Blue Black Red <br> Tip : 1.0mm</p>
+            <p>20.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Linc Pentonic Retractable Ball Pen Blue B-RT', 20.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Linc Pentonic Retractable Ball Pen Blue B-RT', 20.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Linc Pentonic Retractable Ball Pen Blue B-RT')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="images/p2.jpg" alt="Pentel i-zee 4 in 1 Pen">
+            <h3>Pentel i-zee 4 in 1 Pen</h3>
+            <p>Ink Color : Blue Black <br> Red Green <br> Point Size : 1.0mm</p>
+            <p>975.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Pentel i-zee 4 in 1 Pen', 975.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Pentel i-zee 4 in 1 Pen', 975.0)">Buy Now</button>
+            <button class="wishlist" onclick="addToWishlist('Pentel i-zee 4 in 1 Pen')"><span><i class='bx bx-heart'></i></span> Wishlist</button>
+        </div>
+        <div class="product">
+            <img src="images/p3.jpg" alt="Square Fountain Pen">
+            <h3>Square Fountain Pen</h3>
+            <p>Length : 138mm capped & 175mm posted <br> Weight : 32g</p>
+            <p>3400.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Square Fountain Pen', 3400.0)">Add to Cart</button>
+            <button class="buy-now" onclick="buyNow('Square Fountain Pen', 3400.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Square Fountain Pen')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="images/p4.jpg" alt="Cello Signature Carbon Ball Pen">
+            <h3>Cello Signature Carbon Ball Pen</h3>
+            <p>Point Size : 0.7mm <br> Matte Finish Full Black</p>
+            <p>200.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Cello Signature Carbon Ball Pen', 200.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Cello Signature Carbon Ball Pen', 200.0)">Buy Now</button>
+            <button class="wishlist" onclick="addToWishlist('Cello Signature Carbon Ball Pen')"><span><i class='bx bx-heart'></i></span> Wishlist</button>
+        </div>
+        <div class="product">
+            <img src="images/p5.jpg" alt="Unomax Marcus Metal Body Ball Pen">
+            <h3>Unomax Marcus Metal Body Ball Pen</h3>
+            <p>Material Type : Metal Body <br>Grip Type : Unique</p>
+            <p>75.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Unomax Marcus Metal Body Ball Pen', 75.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Unomax Marcus Metal Body Ball Pen', 75.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Unomax Marcus Metal Body Ball Pen')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="images/p6.jpg" alt="Pierre Cardin Black Beauty Twist Ball Pen">
+            <h3>Pierre Cardin Black Beauty Twist Ball Pen</h3>
+            <p>Body Material : Metal <br> Tip : Stainless Steel Tip</p>
+            <p>165.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Pierre Cardin Black Beauty Twist Ball Pen', 165.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Pierre Cardin Black Beauty Twist Ball Pen', 165.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Pierre Cardin Black Beauty Twist Ball Pen')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="images/p7.jpg" alt="Cello Signature Crime Ivory Roller Pen">
+            <h3>Cello Signature Crime Ivory Roller Pen</h3>
+            <p>Weight : 100 grams <br> Tip : 0.7mm fine</p>
+            <p>270.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Cello Signature Crime Ivory Roller Pen', 270.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Cello Signature Crime Ivory Roller Pen', 270.0)">Buy
+                Now</button>
+            <button class="wishlist" onclick="addToWishlist('Cello Signature Crime Ivory Roller Pen')"><span><i class='bx bx-heart'></i></span>
+                Wishlist</button>
+        </div>
+
+        <div class="product">
+            <img src="images/p8.jpg" alt="Flair Inky Gold Fountian Pen">
+            <h3>Flair Inky Gold Fountian Pen</h3>
+            <p>Material : Plastic <br> Ink Color : Blue</p>
+            <p>95.0 Rs.</p>
+            <button class="add-to-cart" onclick="addToCart('Flair Inky Gold Fountian Pen', 95.0)">Add to
+                Cart</button>
+            <button class="buy-now" onclick="buyNow('Flair Inky Gold Fountian Pen', 95.0)">Buy Now</button>
+            <button class="wishlist" onclick="addToWishlist('Flair Inky Gold Fountian Pen')"><span><i class='bx bx-heart'></i></span> Wishlist</button>
+        </div>
+    </div>
+    <div class="cart-wishlist-container">
+        <div class="cart1">
+            <h3>🛒 Shopping Cart</h3>
+            <ul id="cartItems"></ul>
+            <h3 id="cartTotal">Total: 0.00 Rs.</h3>
+            <button id="buyNowCart" class="buy-now-cart" onclick="buyNowCart()">Buy Now All Items</button>
+        </div>
+        <div class="wishlist1">
+            <h3><span><i class='bx bx-heart'></i></span> Wishlist</h3>
+            <ul id="wishlistItems"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
